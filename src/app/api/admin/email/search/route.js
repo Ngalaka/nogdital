@@ -1,6 +1,5 @@
 import connectToDb from "@/lib/connection";
 import Email from "@/app/models/emailModel";
-import { requireAdmin } from "@/lib/requireAdmin";
 
 // GET: Search email records in MongoDB
 export async function GET(req) {
