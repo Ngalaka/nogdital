@@ -1,7 +1,6 @@
 import mongoose from "mongoose";
 import connectToDb from "@/lib/connection";
 import Email from "@/app/models/emailModel";
-import { requireAdmin } from "@/lib/admin-auth";
 
 export async function DELETE(req, { params }) {
   try {
